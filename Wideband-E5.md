@@ -1,3 +1,21 @@
+**Galileo Constellation ICD**
+
+https://www.gsc-europa.eu/sites/default/files/sites/all/files/Galileo_OS_SIS_ICD_v2.1.pdf
+The bible for the E5 signal
+
+**Double Sideband Receiver using Single Sideband correlation**
+
+https://insidegnss.com/getting-to-e5-with-ease-an-altboc-double-sideband-receiver-based-on-single-sideband-correlation/
+Explains how to do a combined receiver using E5a and E5b correlation
+
+**Galileo E5 ICD Supplement**
+
+https://www.researchgate.net/publication/242169981_The_Galileo_E5_AltBOC_Understanding_the_Signal_Structure
+Adds some more explanation as to why the E5 signal is designed and operated 
+
+*ESA navipedia: Galileo Signal Plan*
+https://gssc.esa.int/navipedia/index.php/Galileo_Signal_Plan
+some helpful figures and basic info
 
 **Iono Dispersion**
 
