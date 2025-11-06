@@ -13,7 +13,7 @@ Explains how to do a combined receiver using E5a and E5b correlation
 https://www.researchgate.net/publication/242169981_The_Galileo_E5_AltBOC_Understanding_the_Signal_Structure
 Adds some more explanation as to why the E5 signal is designed and operated 
 
-*ESA navipedia: Galileo Signal Plan*
+**ESA navipedia: Galileo Signal Plan**
 https://gssc.esa.int/navipedia/index.php/Galileo_Signal_Plan
 some helpful figures and basic info
 
