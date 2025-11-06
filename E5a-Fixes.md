@@ -1,13 +1,6 @@
 
 
+Testcase 19:
 
-
-In calculatePseudoranges
-% At first time of fix, local time is initialized by transmitTime and 
-% settings.startOffset
-if (localTime == inf)
-    % maxTime   = max(transmitTime(channelList));
-    maxTime   = median(transmitTime(channelList));
-
-    localTime = maxTime + settings.startOffset/1000;  
-end
+Saw residuals were really bad with a funky navigation solution which suggested a timing issue. 
+<img width="1985" height="1041" alt="image" src="https://github.com/user-attachments/assets/a25d04ac-a594-4f3b-be1d-628265a4af2a" />
