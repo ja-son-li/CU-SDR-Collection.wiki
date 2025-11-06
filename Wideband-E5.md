@@ -14,6 +14,7 @@ https://www.researchgate.net/publication/242169981_The_Galileo_E5_AltBOC_Underst
 Adds some more explanation as to why the E5 signal is designed and operated 
 
 **ESA navipedia: Galileo Signal Plan**
+
 https://gssc.esa.int/navipedia/index.php/Galileo_Signal_Plan
 some helpful figures and basic info
 
