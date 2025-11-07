@@ -21,3 +21,5 @@ To diagnose, I set the initial position in the least squares to be the truth loc
          -3337847.67938196
 
 This makes me think it's not a tracking problem with one of the sats, but a system wide timing issue. 
+
+Try navigation starting later in file (when tracking is better)
