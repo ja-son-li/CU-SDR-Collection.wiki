@@ -5,7 +5,9 @@ Testcase 19:
 Saw residuals were really bad with a funky navigation solution which suggested a timing issue. 
 <img width="1985" height="1041" alt="image" src="https://github.com/user-attachments/assets/a25d04ac-a594-4f3b-be1d-628265a4af2a" />
 
-To diagnose, I set the initial position in the least squares to be the truth location. After the first iteration, I'd expect the residuals to be clustered at the clock bias value +/- some small deviation. Instead I get these residuals (in m), where each one is varying 20 km off the mean. For reference, a clean file only deviates about 25 meters. 
+The tracking results look good and the navigation is passing the CRC check.
+
+To diagnose, I set the initial position in the least squares to be the truth location. After the first iteration, I'd expect the residuals to be clustered at the clock bias value +/- some small deviation. Instead I get these residuals (in m), where each one is varying at least 20 km off the mean. For reference, a clean file only deviates about 25 meters. 
 
          -2925161.96722798
          -2741498.83577418
@@ -17,3 +19,5 @@ To diagnose, I set the initial position in the least squares to be the truth loc
          -2843238.61130529
          -2925150.97529164
          -3337847.67938196
+
+This makes me think it's not a tracking problem with one of the sats, but a system wide timing issue. 
