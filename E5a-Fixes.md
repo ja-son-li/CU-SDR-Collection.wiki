@@ -22,4 +22,11 @@ To diagnose, I set the initial position in the least squares to be the truth loc
 
 This makes me think it's not a tracking problem with one of the sats, but a system wide timing issue. 
 
-Try navigation starting later in file (when tracking is better)
+Try navigation starting later in file (when tracking is better).
+
+Subsets of PRNS failed. 
+High elevation masks. 
+High acquisition thresholds.
+Higher PLL/DLL bandwidths.
+Looked at ephemeris and excluded broadcast group delay == 0.
+
