@@ -30,3 +30,8 @@ High acquisition thresholds.
 Higher PLL/DLL bandwidths.
 Looked at ephemeris and excluded broadcast group delay == 0.
 
+
+Testcase 24
+
+<img width="1638" height="879" alt="image" src="https://github.com/user-attachments/assets/3a7cc6ab-7b0a-4745-9ca2-8e49c7126e97" />
+
