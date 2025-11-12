@@ -27,3 +27,9 @@ iono dispersion across the wideband will cause correlation loss. e.g. at 8 TECU,
 
 https://link.springer.com/article/10.1007/s10291-014-0397-1#Sec3
 To compensate for the wideband dispersion, we can use an [all-pass filter](https://en.wikipedia.org/wiki/All-pass_filter)
+
+
+Testing on File 1
+
+From E5b tracking of this file 
+<img width="562" height="226" alt="image" src="https://github.com/user-attachments/assets/22a14fad-1c8f-4f4e-a660-7a9fb23dc89e" />
