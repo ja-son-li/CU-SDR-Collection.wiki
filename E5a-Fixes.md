@@ -30,6 +30,9 @@ High acquisition thresholds.
 Higher PLL/DLL bandwidths.
 Looked at ephemeris and excluded broadcast group delay == 0.
 
+Looking at the Navresults running L5 gives this start time 
+4.230720834037552e5
+
 
 Testcase 24
 
