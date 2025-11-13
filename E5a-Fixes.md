@@ -33,6 +33,7 @@ Looked at ephemeris and excluded broadcast group delay == 0.
 Looking at the Navresults running L5 gives this start time 
 4.230720834037552e5
 
+The first local time from E5 is 4.230700911379769e5 which is about 2 seconds behind. 
 
 Testcase 24
 
