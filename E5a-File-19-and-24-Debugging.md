@@ -34,7 +34,7 @@ File Number
 25
 26
 
-Looking at the TOW, it seems like the files are not in chronological order with file 19 having a 2 hour older ephemeris? It's also interesting that file 24 looks normal. This trend repeats with all the other PRNs available. 
+It's also interesting that file 24 looks normal. This trend repeats with all the other PRNs available. 
 
 
 **Comparing L5 vs E5a Local Time Estimates**
