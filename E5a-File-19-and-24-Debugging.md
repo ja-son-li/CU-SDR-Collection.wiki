@@ -8,7 +8,7 @@ The following are the phenomenom we've observed and things we've tried so far si
 
 Looking at the ephemeris across these files, files 17-26 show consistent and expected parameters for the ephemeris files for all PRNs. 
 
-TOW from Ephemeris for PRN 10
+TOW from Ephemeris for PRN 10 (we've looked at all PRNs but are showing PRN 10)
 
 421630
 422350
@@ -49,4 +49,4 @@ To diagnose, we set the initial position in the least squares to be the truth lo
 
 From these issues, it shows that up to the point at which the SDR finishes decoding the ephemeris, things are behaving normally. We then deduce that this must either be a clock issue or a pseudorange issue. However, this can't be a clock issue because the sat times are correct and consistent from the ephemeris values. Then, we looked at the pseudorange calculations. The pseudoranges are calculated via 3 things: the code phase, the TOW and the subframe start. Since the ephemeris are being decoded correctly, then the TOW and the subframe start must be correct which leaves any error in the pseudorange calculations from the code phase calculations. We confirm that this makes sense when we replace the initial position solution with the truth position and see large pseudoranges when we expect small values.
 
-Another bizarre phenomenom that  we've observed that may be related to the pseudorange error is that we see offset time values between E5a and L5 of either ~2 sec or ~10 msec. These values alternate between different files and we've observed that both offsets appear in cat 4 files.
+Another bizarre phenomenom that  we've observed that may be related to the pseudorange error is that we see offset time values between E5a and L5 of either ~2 sec or ~10 msec. These values alternate between different files and we've observed that both offsets appear randomly in cat 4 files but are consistent across all PRNs in 1 file. It's worth mentioning that we observe the 2 sec offset in file 19.
