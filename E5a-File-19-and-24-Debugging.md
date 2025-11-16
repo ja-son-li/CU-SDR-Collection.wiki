@@ -2,17 +2,15 @@ Hi Prof Akos,
 
 Here's a collection of the observations we've made regarding the mysteriously bad performance of files 19 and 24 for GAL E5a.
 
-Least squares initialization
-
 **Comparison of Ephemeris Across Files 17-26**
 
-Looking at the ephemeris across these files, file 19 looks to be a clear outlier with regards to TOC and TOW. 
+Looking at the ephemeris across these files, files 17-26 show consistent and expected parameters for the ephemeris files for all PRNs. 
 
 TOW from Ephemeris for PRN 10
 
 421630
 422350
-412290
+423070
 423790
 424510
 425230
@@ -34,10 +32,9 @@ File Number
 25
 26
 
-It's also interesting that file 24 looks normal. This trend repeats with all the other PRNs available. 
+This shows that up to the point at which the SDR finishes decoding the ephemeris, things are behaving normally. We then deduce that this must either be a clock issue or a pseudorange issue. However, this can't be a clock issue because the sat times are correct and consistent from the ephemeris values. Then, we looked at the pseudorange calculations. The pseudoranges are calculated via 3 things: the code phase, the TOW and the subframe start. Since the ephemeris are being decoded correctly, then the TOW and the subframe start must be correct which leaves any error in the pseudorange calculations from the code phase calculations. We confirm that this makes sense when we replace the initial position solution with the truth position and see large pseudoranges when we expect small values.
+
+Another bizarre phenomenom that  we've observed that may be related to the pseudorange error is that we see offset time values between E5a and L5 of either ~2 sec or ~10 msec. These values alternate between different files and we've observed that both offsets appear in cat 4 files.
 
 
-**Comparing L5 vs E5a Local Time Estimates**
-
-Difference in clock between E5a and L5 is ~2 seconds for file 19. 
-
+Least squares initialization
