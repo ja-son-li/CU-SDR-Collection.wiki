@@ -1,6 +1,8 @@
 Hi Prof Akos, 
 
-Here's a collection of the observations we've made regarding the mysteriously bad performance of files 19 and 24 for GAL E5a.
+Here's a list of things we've tried prior to our meeting this past week: Try navigation starting later in file (when tracking is better), subsets of PRNS, high elevation masks, high acquisition thresholds, higher PLL/DLL bandwidths, looked at ephemeris and excluded broadcast group delay == 0.
+
+The following are the phenomenom we've observed and things we've tried so far since our last meeting:
 
 **Comparison of Ephemeris Across Files 17-26**
 
