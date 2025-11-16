@@ -66,5 +66,21 @@ transmit time for E5 file 19 for each satellite are at the first epoch:
 4.230700033224371e+05
 4.230700057872064e+05
 
+We compared this to L5 which has a local time of: 
+
+4.230720836796206e+05
+
+and transmit times of: 
+
+423072.014877621
+423072.010089974
+423072.007187262
+423072.005985528
+423072.010445069
+423072.002265633
+423072.00690751
+423072.000000093  
+
+which shows that the transmit time of the pseudorange calculations are correct.
 
 Another bizarre phenomenom that  we've observed that may be related to the pseudorange error is that we see offset time values between E5a and L5 of either ~2 sec or ~10 msec. These values alternate between different files and we've observed that both offsets appear randomly in cat 4 files but are consistent across all PRNs in 1 file. It's worth mentioning that we observe the 2 sec offset in file 19.
