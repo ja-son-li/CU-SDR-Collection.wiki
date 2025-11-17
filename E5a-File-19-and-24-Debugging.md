@@ -34,7 +34,7 @@ File Number
 25
 26
 
-To diagnose, we set the initial position in the least squares to be the truth location. After the first iteration, we'd expect the residuals to be clustered at the clock bias value +/- some small deviation. Instead we get these residuals below (in m), where each one is varying more than 20 km off the mean. For reference, a cat 4 file only deviates by about 25 meters.
+To diagnose, we set the initial position in the least squares to be the truth location. After the first iteration, we'd expect the residuals to be clustered at the clock bias value +/- some small deviation. Instead we get these residuals below (in m), where each one is varying more than 20 km off the mean.
 
 -2925161.96722798
 -2741498.83577418
