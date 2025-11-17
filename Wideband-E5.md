@@ -33,3 +33,9 @@ Testing on File 1
 
 From E5b tracking of this file 
 <img width="551" height="287" alt="image" src="https://github.com/user-attachments/assets/299215d2-8b27-418b-8a01-8f37bf178e02" />
+
+
+acq just e5b
+<img width="522" height="447" alt="image" src="https://github.com/user-attachments/assets/9709d5b6-73cf-433f-811e-73e516f334c2" />
+acq e5 combined
+<img width="522" height="447" alt="image" src="https://github.com/user-attachments/assets/539adc76-705a-44f4-9593-8aaefabc97cb" />
