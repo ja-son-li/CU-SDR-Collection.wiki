@@ -34,7 +34,7 @@ File Number
 25
 26
 
-To diagnose, we set the initial position in the least squares to be the truth location. After the first iteration, we'd expect the residuals to be clustered at the clock bias value +/- some small deviation. Instead we get these residuals (in m), where each one is varying at least 20 km off the mean. For reference, a cat 4 file only deviates by about 25 meters.
+To diagnose, we set the initial position in the least squares to be the truth location. After the first iteration, we'd expect the residuals to be clustered at the clock bias value +/- some small deviation. Instead we get these residuals below (in m), where each one is varying more than 20 km off the mean. For reference, a cat 4 file only deviates by about 25 meters.
 
 -2925161.96722798
 -2741498.83577418
@@ -47,7 +47,7 @@ To diagnose, we set the initial position in the least squares to be the truth lo
 -2925150.97529164
 -3337847.67938196
 
-From these issues, it shows that up to the point at which the SDR finishes decoding the ephemeris, things are behaving normally. We then deduce that this must either be a clock sync issue or a pseudorange calculation issue. However, this can't be a clock sync issue because the sat times are correct and consistent from the ephemeris values. Then, we looked at the pseudorange calculations. The pseudoranges are calculated via 3 things: the code phase, the TOW and the subframe start. Since the ephemeris are being decoded correctly, then the TOW and the subframe start must be correct which leaves any error in the pseudorange calculations from the code phase calculations. We confirm that this makes sense when we replace the initial position solution with the truth position and see large pseudoranges when we expect small values. We investigate the psedorange calculations by comparing with L5:
+From these issues, it shows that up to the point at which the SDR finishes decoding the ephemeris, things seem to be behaving normally. This could be a bug with the pseudorange calculation which are dependent on the code phase, the TOW, and the subframe start index. Since the ephemeris are being decoded correctly, then the TOW should be correct which leaves any error in the pseudorange calculations from the code phase calculations or subframe index estimate. We investigate the pseudorange calculations by comparing with L5:
 
 We see that the local time for E5a is: 4.230700812876658e+05
 
@@ -79,4 +79,4 @@ and transmit times of each PRN in file 19 for L5:
 
 The consistency of these values for both E5a and L5 suggest that these aren't the issues.
 
-Another bizarre phenomenom that  we've observed that may be related to the pseudorange error is that we see offset time values between E5a and L5 of either ~2 sec or ~10 msec. These values alternate between different files and we've observed that both offsets appear randomly in cat 4 files but are consistent across all PRNs in 1 file. It's worth mentioning that we observe the 2 sec offset in file 19.
+Another bizarre phenomenon that we've observed that may be related to the pseudorange error is that we see offset time values between E5a and L5 of either ~2 sec or ~10 msec. These values alternate between different files and we've observed that both offsets appear randomly in cat 4 files but are consistent across all PRNs in 1 file. It's worth mentioning that we observe the 2 sec offset in file 19.
