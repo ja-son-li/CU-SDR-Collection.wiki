@@ -47,30 +47,26 @@ To diagnose, we set the initial position in the least squares to be the truth lo
 -2925150.97529164
 -3337847.67938196
 
-From these issues, it shows that up to the point at which the SDR finishes decoding the ephemeris, things are behaving normally. We then deduce that this must either be a clock issue or a pseudorange issue. However, this can't be a clock issue because the sat times are correct and consistent from the ephemeris values. Then, we looked at the pseudorange calculations. The pseudoranges are calculated via 3 things: the code phase, the TOW and the subframe start. Since the ephemeris are being decoded correctly, then the TOW and the subframe start must be correct which leaves any error in the pseudorange calculations from the code phase calculations. We confirm that this makes sense when we replace the initial position solution with the truth position and see large pseudoranges when we expect small values.
+From these issues, it shows that up to the point at which the SDR finishes decoding the ephemeris, things are behaving normally. We then deduce that this must either be a clock sync issue or a pseudorange calculation issue. However, this can't be a clock sync issue because the sat times are correct and consistent from the ephemeris values. We confirm that this makes sense when we replace the initial position solution with the truth position and see large pseudoranges when we expect small values. Then, we looked at the pseudorange calculations. The pseudoranges are calculated via 3 things: the code phase, the TOW and the subframe start. Since the ephemeris are being decoded correctly, then the TOW and the subframe start must be correct which leaves any error in the pseudorange calculations from the code phase calculations. We confirm that this makes sense when we replace the initial position solution with the truth position and see large pseudoranges when we expect small values. We investigate the psedorange calculations by comparing with L5:
 
-We see that the local time is: 
-
-4.230700812876658e+05
+We see that the local time for E5a is: 4.230700812876658e+05
 
 transmit time for E5 file 19 for each satellite are at the first epoch: 
 
-4.230700124856657e+05
-4.230700110578095e+05
-4.230700073750208e+05
-4.230700044892275e+05
-4.230700053836175e+05
-4.230700112240323e+05
-4.230700000000813e+05
-4.230700013467103e+05
-4.230700033224371e+05
-4.230700057872064e+05
+423070.0124856657
+423070.0110578095
+423070.0073750208
+423070.0044892275
+423070.0053836175
+423070.0112240323
+423070.0000000813
+423070.0013467103
+423070.0033224371
+423070.0057872064
 
-We compared this to L5 which has a local time of: 
+We compared this to L5 which has a local time of: 4.230720836796206e+05
 
-4.230720836796206e+05
-
-and transmit times of: 
+and transmit times of each PRN in file 19 for L5: 
 
 423072.014877621
 423072.010089974
@@ -81,6 +77,6 @@ and transmit times of:
 423072.00690751
 423072.000000093  
 
-which shows that the transmit time of the pseudorange calculations are correct.
+The consistency of these values for both E5a and L5 suggest that these aren't the issues.
 
 Another bizarre phenomenom that  we've observed that may be related to the pseudorange error is that we see offset time values between E5a and L5 of either ~2 sec or ~10 msec. These values alternate between different files and we've observed that both offsets appear randomly in cat 4 files but are consistent across all PRNs in 1 file. It's worth mentioning that we observe the 2 sec offset in file 19.
