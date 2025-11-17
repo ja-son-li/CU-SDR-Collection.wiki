@@ -32,4 +32,4 @@ To compensate for the wideband dispersion, we can use an [all-pass filter](https
 Testing on File 1
 
 From E5b tracking of this file 
-<img width="562" height="226" alt="image" src="https://github.com/user-attachments/assets/22a14fad-1c8f-4f4e-a660-7a9fb23dc89e" />
+<img width="551" height="287" alt="image" src="https://github.com/user-attachments/assets/299215d2-8b27-418b-8a01-8f37bf178e02" />
