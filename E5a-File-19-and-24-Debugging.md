@@ -48,7 +48,6 @@ To diagnose, we set the initial position in the least squares to be the truth lo
 -3337847.67938196
 
 
-
 **Transmit Time, Local Time, and Pseudoranges**
 
 From these issues, it shows that up to the point at which the SDR finishes decoding the ephemeris, things seem to be behaving normally. This could be a bug with the pseudorange calculation which are dependent on the code phase, the TOW, and the subframe start index. Since the ephemeris are being decoded correctly, then the TOW should be correct which leaves any error in the pseudorange calculations from the code phase calculations or subframe index estimate. We investigate the pseudorange calculations by comparing with L5:
