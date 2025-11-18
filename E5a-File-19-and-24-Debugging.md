@@ -1,5 +1,3 @@
-Hi Prof Akos, 
-
 Here's a list of things we've tried prior to our meeting this past week: Try navigation starting later in file (when tracking is better), subsets of PRNS, high elevation masks, high acquisition thresholds, higher PLL/DLL bandwidths, looked at ephemeris and excluded broadcast group delay == 0.
 
 The following are the phenomenom we've observed and things we've tried so far since our last meeting:
@@ -80,6 +78,6 @@ and transmit times of each PRN in file 19 for L5:
 423072.00690751
 423072.000000093  
 
-The consistency of these values for both E5a and L5 suggest that these aren't the issues.
+We see that there is a 2 sec offset in both the transit and local times between E5a and L5.
 
-Another bizarre phenomenon that we've observed that may be related to the pseudorange error is that we see offset time values between E5a and L5 of either ~2 sec or ~10 msec. These values alternate between different files and we've observed that both offsets appear randomly in cat 4 files but are consistent across all PRNs in 1 file. It's worth mentioning that we observe the 2 sec offset in file 19.
+We see this offset time value varies between E5a and L5 by either ~2 sec or ~10 msec. These values alternate between different files and we've observed that both offsets appear randomly in cat 4 files but are consistent across all PRNs in 1 file.
