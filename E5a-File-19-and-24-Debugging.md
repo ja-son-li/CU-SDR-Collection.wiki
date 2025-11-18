@@ -8,29 +8,16 @@ Looking at the ephemeris across these files, files 17-26 show consistent and exp
 
 TOW from Ephemeris for PRN 10 (we've looked at all PRNs but are showing PRN 10)
 
-421630
-422350
-423070
-423790
-424510
-425230
-425950
-426670
-427380
-428100
-
-File Number
-
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
+421630 (File 17)
+422350 (File 18)
+**423070 (File 19)**
+423790 (File 20)
+424510 (File 21)
+425230 (File 22)
+425950 (File 23)
+426670 (File 24)
+427380 (File 25)
+**428100 (File 26)**
 
 To diagnose, we set the initial position in the least squares to be the truth location. After the first iteration, we'd expect the residuals to be clustered at the clock bias value +/- some small deviation. Instead we get these residuals below (in m), where each one is varying more than 20 km off the mean.
 
