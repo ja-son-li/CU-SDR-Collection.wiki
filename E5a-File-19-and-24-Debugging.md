@@ -1,6 +1,17 @@
 Here's a list of things we've tried prior to our meeting this past week: Try navigation starting later in file (when tracking is better), subsets of PRNS, high elevation masks, high acquisition thresholds, higher PLL/DLL bandwidths, looked at ephemeris and excluded broadcast group delay == 0.
 
-The following are the phenomenom we've observed and things we've tried so far since our last meeting:
+To diagnose, we set the initial position in the least squares to be the truth location. After the first iteration, we'd expect the residuals to be clustered at the clock bias value +/- some small deviation. Instead we get these residuals below (in m), where each one is varying more than 20 km off the mean.
+
+* -2925161.96722798
+* -2741498.83577418
+* -3159555.84545451
+* -2925134.42972733
+* -2579896.26072358
+* -2961744.08220471
+* -3058466.74933732
+* -2843238.61130529
+* -2925150.97529164
+* -3337847.67938196
 
 **Comparison of Ephemeris Across Files 17-26**
 
@@ -19,19 +30,7 @@ TOW from Ephemeris for PRN 10 (we've looked at all PRNs but are showing PRN 10)
 * 427380 (File 25)
 * **428100 (File 26)**
 
-To diagnose, we set the initial position in the least squares to be the truth location. After the first iteration, we'd expect the residuals to be clustered at the clock bias value +/- some small deviation. Instead we get these residuals below (in m), where each one is varying more than 20 km off the mean.
-
-* -2925161.96722798
-* -2741498.83577418
-* -3159555.84545451
-* -2925134.42972733
-* -2579896.26072358
-* -2961744.08220471
-* -3058466.74933732
-* -2843238.61130529
-* -2925150.97529164
-* -3337847.67938196
-
+It's worth noting file 19 of L5 shows a TOW of 423072, showing a 2 sec offset
 
 **Transmit Time, Local Time, and Pseudoranges**
 
