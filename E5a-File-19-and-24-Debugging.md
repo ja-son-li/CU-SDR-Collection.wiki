@@ -30,7 +30,11 @@ TOW from Ephemeris for PRN 10 (we've looked at all PRNs but are showing PRN 10)
 * 427380 (File 25)
 * **428100 (File 26)**
 
-It's worth noting file 19 of L5 shows a TOW of 423072, showing a 2 sec offset. This could be introduce an issue with the pseudorange calculations which are dependent on the code phase, the TOW, and the subframe start index. We investigate the pseudorange calculations (which uses the local time and transit time) by comparing with L5:
+2 intersting things worth noting from this information are:
+* file 19 of L5 shows a TOW of 423072, showing a 2 sec offset
+* The step between each file for L5 is exactly 720 sec
+
+This could be introduce an issue with the pseudorange calculations which are dependent on the code phase, the TOW, and the subframe start index. We investigate the pseudorange calculations (which uses the local time and transit time) by comparing with L5:
 
 We see that the local time for E5a is: 423070.0812876658
 
