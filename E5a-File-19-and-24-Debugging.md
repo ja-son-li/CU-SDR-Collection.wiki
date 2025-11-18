@@ -30,13 +30,9 @@ TOW from Ephemeris for PRN 10 (we've looked at all PRNs but are showing PRN 10)
 * 427380 (File 25)
 * **428100 (File 26)**
 
-It's worth noting file 19 of L5 shows a TOW of 423072, showing a 2 sec offset
+It's worth noting file 19 of L5 shows a TOW of 423072, showing a 2 sec offset. This could be introduce an issue with the pseudorange calculations which are dependent on the code phase, the TOW, and the subframe start index. We investigate the pseudorange calculations (which uses the local time and transit time) by comparing with L5:
 
-**Transmit Time, Local Time, and Pseudoranges**
-
-From these issues, it shows that up to the point at which the SDR finishes decoding the ephemeris, things seem to be behaving normally. This could be a bug with the pseudorange calculations which are dependent on the code phase, the TOW, and the subframe start index. Since the ephemeris are being decoded correctly, then the TOW should be correct which leaves any error in the pseudorange calculations from the code phase calculations or subframe index estimate. We investigate the pseudorange calculations by comparing with L5:
-
-We see that the local time for E5a is: 4.230700812876658e+05
+We see that the local time for E5a is: 423070.0812876658
 
 transmit time for E5 file 19 for each satellite are at the first epoch: 
 
@@ -51,7 +47,7 @@ transmit time for E5 file 19 for each satellite are at the first epoch:
 * 423070.0033224371
 * 423070.0057872064
 
-We compared this to L5 which has a local time of: 4.230720836796206e+05
+L5 has a local time of: 423072.0836796206
 
 and transmit times of each PRN in file 19 for L5: 
 
@@ -64,6 +60,4 @@ and transmit times of each PRN in file 19 for L5:
 * 423072.00690751
 * 423072.000000093  
 
-We see that there is a 2 sec offset in both the transit and local times between E5a and L5.
-
-We see this offset time value varies between E5a and L5 by either ~2 sec or ~10 msec. These values alternate between different files and we've observed that both offsets appear randomly in cat 4 files but are consistent across all PRNs in 1 file.
+We see that the 2 sec offset in both the transit and local times between E5a and L5. When we investigate other files, we see this offset time value varies between E5a and L5 by either ~2 sec or ~10 msec. These values alternate between different files and we've observed that both offsets appear randomly in cat 4 files but are consistent across all PRNs in 1 file.
