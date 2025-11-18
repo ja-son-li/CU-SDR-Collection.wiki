@@ -64,4 +64,8 @@ and transmit times of each PRN in file 19 for L5:
 * 423072.00690751
 * 423072.000000093  
 
-We see that the 2 sec offset in both the transit and local times between E5a and L5. When we investigate other files, we see this offset time value varies between E5a and L5 by either ~2 sec or ~10 msec. These values alternate between different files and we've observed that both offsets appear randomly in cat 4 files but are consistent across all PRNs in 1 file.
+We see that the 2 sec offset in both the transit and local times between E5a and L5. When we investigate other files, we see this offset time value varies between E5a and L5 by either ~2 sec or ~10 msec. These values alternate between different files and we've observed that both offsets appear randomly in cat 4 files but are consistent across all PRNs in 1 file. It's worth noting that the INAV message for E5a is 2 sec so Prof Akos thinks that the SDR is latching onto the previous or next INAV message. However, I added and subtracted 2 sec to the ephemeris TOW and that didn't fix the issue
+
+
+
+
