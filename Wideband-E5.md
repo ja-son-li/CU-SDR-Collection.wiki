@@ -66,3 +66,6 @@ CS201 842E9
 **Autocorrelation**
 
 <img width="550" height="446" alt="image" src="https://github.com/user-attachments/assets/a7440249-7954-4985-a3ba-258758359def" />
+
+
+Effective 'edge rate' is double subcarrier or 30.69 MHz since in a BOC modulation, the carrier causes a bit flip twice a cycle.  
