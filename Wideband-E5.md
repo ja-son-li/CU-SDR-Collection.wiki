@@ -62,3 +62,7 @@ CS201 842E9
 
 
 <img width="550" height="446" alt="image" src="https://github.com/user-attachments/assets/780f6c10-c26f-4dbf-ab9c-caec7d3a647b" />
+
+**Autocorrelation**
+
+<img width="550" height="446" alt="image" src="https://github.com/user-attachments/assets/a7440249-7954-4985-a3ba-258758359def" />
