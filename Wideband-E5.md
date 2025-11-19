@@ -54,3 +54,9 @@ Acq e5 combined (no secondary code)
 
 CS41 hex E
 CS201 842E9
+
+
+**spectrum** 
+
+<img width="539" height="451" alt="image" src="https://github.com/user-attachments/assets/51b96192-2f73-4398-ad58-8eebfa96e930" />
+
