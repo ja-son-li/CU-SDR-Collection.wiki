@@ -58,5 +58,4 @@ CS201 842E9
 
 **spectrum** 
 
-<img width="539" height="451" alt="image" src="https://github.com/user-attachments/assets/51b96192-2f73-4398-ad58-8eebfa96e930" />
-
+<img width="550" height="446" alt="image" src="https://github.com/user-attachments/assets/dc67fd4a-fab0-4746-8536-b768e64f4106" />
